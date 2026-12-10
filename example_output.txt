@@ -1,0 +1,34 @@
+THE STUDY
+  807 participants: 202 in group A (group = A) and 605 in group B. 6 seeds and 801 recruits.
+  801 recruits have a delay: the time from their recruiter's finish to their own start.
+  The times were read as dates and times.
+  Group A: 202 recruits, mean delay 1.90 days, median 0.21 days, 35% longer than a day.
+  Group B: 599 recruits, mean delay 1.49 days, median 0.30 days, 31% longer than a day.
+  These plain figures describe the study. They are not a test: they mix a group's speed with the times
+  at which its codes went out.
+
+1. THE STRATIFIED COMPARISON (the test of the timing assumption)
+  Time slots of 6 hours, by the recruiter's finish time. 71 of 94 slots hold recruits of both groups
+  (198 from group A and 516 from group B). Differences are group A minus group B.
+  Mean delay:  +0.580 days  (p = 0.0150; 95% interval +0.043 to +1.058)
+  Late share (delays longer than a day):  +6.6 points  (p = 0.0864; 95% interval -1.0 to +14.3)
+  Ranks:  in 53.4% of the pairs of a group A recruit and a group B recruit in the same slot, the
+          group A recruit took longer (a tie counts as half a pair).
+          Rank statistic of the paper, which weights the slots: p = 0.3356
+  Reading: the test on the mean delay rejects at the 5% level. Group A's recruits arrived later than
+  the other group's by more than chance would explain: the timing assumption failed. The test does
+  not say how much this changed the sample, nor why the group was slow.
+
+2. THE WITHIN-FAMILY COMPARISON
+  49 recruiters have recruits from both groups (105 recruits).
+  Mean delay within these families, group A minus group B:  +1.507 days  (p = 0.0536)
+  This comparison sees only differences between the recruits of the same recruiter. It cannot see
+  slowness that sits with the recruiters.
+
+3. ESTIMATES OF GROUP A'S SHARE OF THE POPULATION
+  Naive share (share of the sample):  25.0%
+  RDS-II:                             25.8%
+  RDS-I:                              28.9%
+  Lu's estimator:                     29.3%
+
+Settings: 4999 permutations, 2000 bootstrap samples, seed 1, rdstiming 1.1.2.
